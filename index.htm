@@ -1,0 +1,343 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <link href="src/output.css" rel="stylesheet">
+    <title>bigspring</title>
+    <style>
+        html,
+        body {
+            position: relative;
+            height: 100%;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .swiper {
+            width: 50%;
+            height: 50%;
+        }
+
+        .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            color: #fff;
+            /* Slayd daxilindəki yazılar oxunsun deyə ağ rəng */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="w-full bg-white top-0 z-50 border-b border-gray-100">
+        <div class="desktop-menu h-20 hidden lg:flex items-center justify-around mx-auto max-w-7xl w-full px-6">
+            <div class="flex items-center gap-8">
+                <div class="logo w-32 shrink-0">
+                    <a href="">
+                        <img src="img/logo.png" alt="ABB Logo" class="w-full h-auto">
+                    </a>
+                </div>
+            </div>
+            <div class="pt-4">
+                <ul class="flex items-center gap-6 text-[15px] font-medium text-black">
+                    <li><a href="" class="hover:text-[#0aa8a7] pb-6.5 mt-1 inline-block">Home</a></li>
+                    <li><a href="" class="hover:text-[#0aa8a7] pb-6.5 mt-1 inline-block transition">Blog</a></li>
+                    <li><a href="" class="hover:text-[#0aa8a7] pb-6.5 mt-1 inline-block transition">Pricing</a></li>
+                    <li><a href="" class="hover:text-[#0aa8a7] pb-6.5 mt-1 inline-block transition">Contact</a></li>
+                    <li><a href="" class="hover:text-[#0aa8a7] pb-6.5 mt-1 inline-block transition">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="flex items-center gap-5 text-black font-medium text-sm">
+                <a href=""
+                    class="flex items-center gap-2 bg-[#0aa8a7] text-white py-3 px-5 rounded-3xl transition font-semibold text-sm shadow-sm ml-2">
+                    <span>Get Started</span>
+                </a>
+            </div>
+        </div>
+        <div class="mobil-menu h-16 lg:hidden flex items-center justify-between px-4">
+            <div class="logo w-28">
+                <img src="img/logo.png" alt="ABB Logo" class="w-full h-auto">
+            </div>
+            <a href="" class="text-black text-lg p-1"><i class="fa-solid fa-bars"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="container mx-auto flex items-center justify-center">
+                <div class="flex w-[800px] items-center text-center justify-center flex-col my-5 p-5">
+                    <h1 class="text-4xl font-semibold">Let us solve your critical website development challenges</h1>
+                    <p class="text-[#777777] py-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam nihil
+                        enim maxime corporis cumque totam aliquid nam sint inventore optio modi neque laborum officiis
+                        necessitatibus.</p>
+                    <img src="img/banner-art.svg" alt="" class="w-[750px] h-[390px]">
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-[#edf6f5] py-16 px-4 md:px-12 lg:px-24">
+            <div class="max-w-7xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-semibold text-[#1f2937] mb-12">
+                    Something You Need To Know
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
+                    <div
+                        class="bg-white rounded-2xl p-8 text-center flex flex-col hover:shadow-lg items-center shadow-sm w-full max-w-[400px] min-h-[250px] justify-center">
+                        <img src="img/code.svg" alt="Clean Code" class="w-9 h-9 mb-4">
+                        <h3 class="text-xl font-semibold text-[#1f2937] mb-2">Clean Code</h3>
+                        <p class="text-[#777777] text-sm leading-relaxed">Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit quam nihil</p>
+                    </div>
+                    <div
+                        class="bg-white rounded-2xl p-8 text-center flex flex-col hover:shadow-lg items-center shadow-sm w-full max-w-[400px] min-h-[250px] justify-center">
+                        <img src="img/oop.svg" alt="Object Oriented" class="w-9 h-9 mb-4">
+                        <h3 class="text-xl font-semibold text-[#1f2937] mb-2">Object Oriented</h3>
+                        <p class="text-[#777777] text-sm leading-relaxed">Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit quam nihil</p>
+                    </div>
+                    <div
+                        class="bg-white rounded-2xl p-8 text-center flex flex-col hover:shadow-lg items-center shadow-sm w-full max-w-[400px] min-h-[250px] justify-center">
+                        <img src="img/user-clock.svg" alt="24h Service" class="w-9 h-9 mb-4">
+                        <h3 class="text-xl font-semibold text-[#1f2937] mb-2">24h Service</h3>
+                        <p class="text-[#777777] text-sm leading-relaxed">Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit quam nihil</p>
+                    </div>
+                    <div
+                        class="bg-white rounded-2xl p-8 text-center flex flex-col hover:shadow-lg items-center shadow-sm w-full max-w-[400px] min-h-[250px] justify-center">
+                        <img src="img/love.svg" alt="Value for Money" class="w-9 h-9 mb-4">
+                        <h3 class="text-xl font-semibold text-[#1f2937] mb-2">Value for Money</h3>
+                        <p class="text-[#777777] text-sm leading-relaxed">Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit quam nihil</p>
+                    </div>
+                    <div
+                        class="bg-white rounded-2xl p-8 text-center flex flex-col hover:shadow-lg items-center shadow-sm w-full max-w-[400px] min-h-[250px] justify-center">
+                        <img src="img/speedometer.svg" alt="Faster Response" class="w-9 h-9 mb-4">
+                        <h3 class="text-xl font-semibold text-[#1f2937] mb-2">Faster Response</h3>
+                        <p class="text-[#777777] text-sm leading-relaxed">Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit quam nihil</p>
+                    </div>
+                    <div
+                        class="bg-white rounded-2xl p-8 text-center flex flex-col hover:shadow-lg items-center shadow-sm w-full max-w-[400px] min-h-[250px] justify-center">
+                        <img src="img/cloud.svg" alt="Cloud Support" class="w-9 h-9 mb-4">
+                        <h3 class="text-xl font-semibold text-[#1f2937] mb-2">Cloud Support</h3>
+                        <p class="text-[#777777] text-sm leading-relaxed">Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit quam nihil</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white flex flex-row items-center justify-center">
+            <div class="flex ml-[50px] w-[600px] text-left flex-col p-5">
+                <h2 class="text-3xl font-semibold">It is the most advanced digital marketing and it company.</h2>
+                <p class="text-[#777777] py-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Consequat
+                    tristique eget amet, tempus eu at consecttur. Leo facilisi nunc viverra tellus. Ac laoreet sit vel
+                    consquat. consectetur adipiscing elit. Consequat tristique eget amet, tempus eu at consecttur. Leo
+                    facilisi nunc viverra tellus. Ac laoreet sit vel consquat.</p>
+                <span class="text-[#0aa8a7]">Check it out ➝</span>
+            </div>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="img/service-slide-1.png" class="!w-[600px]" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/service-slide-2.png" class="!w-[600px]" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/service-slide-3.png" class="!w-[600px]" alt="">
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-[#edf6f5] flex flex-row items-center justify-center">
+            <div>
+                <img src="img/service-slide-1.png" class="!w-[600px]" alt="">
+            </div>
+            <div class="flex ml-[50px] w-[600px] text-left flex-col p-5">
+                <h2 class="text-3xl font-semibold">It is a privately owned Information and cyber security company</h2>
+                <p class="text-[#777777] py-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Consequat
+                    tristique eget amet, tempus eu at consecttur. Leo facilisi nunc viverra tellus. Ac laoreet sit vel
+                    consquat. consectetur adipiscing elit. Consequat tristique eget amet, tempus eu at consecttur. Leo
+                    facilisi nunc viverra tellus. Ac laoreet sit vel consquat.</p>
+                <span class="text-[#0aa8a7]">Check it out ➝</span>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white flex flex-row items-center justify-center">
+            <div class="flex ml-[50px] w-[600px] text-left flex-col p-5">
+                <h2 class="text-3xl font-semibold">It’s a team of experienced and skilled people with distributions</h2>
+                <p class="text-[#777777] py-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Consequat
+                    tristique eget amet, tempus eu at consecttur. Leo facilisi nunc viverra tellus. Ac laoreet sit vel
+                    consquat. consectetur adipiscing elit. Consequat tristique eget amet, tempus eu at consecttur. Leo
+                    facilisi nunc viverra tellus. Ac laoreet sit vel consquat.</p>
+                <span class="text-[#0aa8a7]">Check it out ➝</span>
+            </div>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="img/service-slide-1.png" class="!w-[600px]" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/service-slide-2.png" class="!w-[600px]" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/service-slide-3.png" class="!w-[600px]" alt="">
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-[#edf6f5] flex flex-row items-center justify-center">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="img/service-slide-1.png" class="!w-[600px]" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/service-slide-2.png" class="!w-[600px]" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/service-slide-3.png" class="!w-[600px]" alt="">
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <div class="flex ml-[50px] w-[600px] text-left flex-col p-5">
+                <h2 class="text-3xl font-semibold">A company standing different from others</h2>
+                <p class="text-[#777777] py-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Consequat
+                    tristique eget amet, tempus eu at consecttur. Leo facilisi nunc viverra tellus. Ac laoreet sit vel
+                    consquat. consectetur adipiscing elit. Consequat tristique eget amet, tempus eu at consecttur. Leo
+                    facilisi nunc viverra tellus. Ac laoreet sit vel consquat.</p>
+                <span class="text-[#0aa8a7]">Check it out ➝</span>
+            </div>
+        </section>
+        <section class="m-[90px] flex items-center justify-center flex-col">
+            <h2 class="text-4xl font-semibold text-center">Experience the best workflow with us
+            </h2>
+            <img src="img/banner.svg" class="max-w-full h-[296px] mt-[50px]" alt="">
+        </section>
+        <section class="flex items-center my-[100px] justify-center">
+            <div class="flex flex-row items-center justify-between w-[900px] p-5 h-[300px] shadow-xl">
+                <div class="mx-5">
+                    <img src="img/cta.svg" alt="">
+                </div>
+                <div class="mx-5">
+                    <h2 class="text-3xl font-semibold">Ready to get started?</h2>
+                    <p class="text-[#777777] py-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Consequat
+                        tristique eget amet, tempus eu at consecttur.</p>
+                    <p class="inline-block">
+                        <a href=""
+                            class="flex items-center gap-2 bg-[#0aa8a7] text-white py-3 px-5 rounded-3xl transition font-semibold text-sm shadow-sm ml-2">
+                            <span>Contact Us</span>
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#edf6f5] pt-16 pb-8 px-4 md:px-12 lg:px-24 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+
+                <div class="flex flex-col text-left">
+                    <h4 class="text-xl font-bold text-[#1f2937] mb-5">Company</h4>
+                    <ul class="space-y-3 text-[#777777] text-sm">
+                        <li><a href="">Pricing</a></li>
+                        <li><a href="">Quick Start</a></li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col text-left">
+                    <h4 class="text-xl font-bold text-[#1f2937] mb-5">Product</h4>
+                    <ul class="space-y-3 text-[#777777] text-sm">
+                        <li><a href="">Features</a></li>
+                        <li><a href="">Platform</a></li>
+                        <li><a href="">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col text-left">
+                    <h4 class="text-xl font-bold text-[#1f2937] mb-5">Support</h4>
+                    <ul class="space-y-3 text-[#777777] text-sm">
+                        <li><a href="">FAQ</a></li>
+                        <li><a href="">Privacy Policy</a></li>
+                        <li><a href="">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col text-left space-y-4">
+                    <div class="w-36">
+                        <img src="img/logo.png" alt="Bigspring Logo" class="w-full h-auto">
+                    </div>
+                    <p class="text-[#777777] text-sm leading-relaxed">
+                        Lorem ipsum dolor sit amet, consectetur elit. Consjat tristique eget amet, tempus eu at cttur.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href=""
+                            class="w-8 h-8 rounded-full border border-[#0aa8a7] text-[#0aa8a7] flex items-center justify-center text-sm">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href=""
+                            class="w-8 h-8 rounded-full border border-[#0aa8a7] text-[#0aa8a7] flex items-center justify-center text-sm">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href=""
+                            class="w-8 h-8 rounded-full border border-[#0aa8a7] text-[#0aa8a7] flex items-center justify-center text-sm">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href=""
+                            class="w-8 h-8 rounded-full border border-[#0aa8a7] text-[#0aa8a7] flex items-center justify-center text-sm">
+                            <i class="fa-brands fa-skype"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="border-t border-gray-200 pt-6 text-center text-sm text-[#777777]">
+                <p>Designed and Developed By <span class="font-semibold text-gray-700">Themefisher</span> • Distributed
+                    by <span class="font-semibold text-gray-700">ThemeWagon</span></p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+        });
+    </script>
+</body>
+
+</html>
